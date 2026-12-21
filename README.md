@@ -6,3 +6,7 @@
 https://www.mcc-mnc.com/#database
 
 https://mcc-mnc.org/
+
+广告位
+
+<a href="https://h5.lot-ml.com/ProductEn/Index/2385241a9052d499">-特惠号卡免费领-</a>
